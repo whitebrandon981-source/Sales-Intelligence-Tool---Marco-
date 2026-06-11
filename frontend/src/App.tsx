@@ -1,5 +1,5 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { setBaseUrl } from "@workspace/api-client-react";
+import { setBaseUrl } from "@/lib/api-client";
 import { useEffect, useState } from "react";
 import BriefingPage from "@/pages/BriefingPage";
 import ArchitecturePage from "@/pages/ArchitecturePage";

@@ -1,5 +1,5 @@
 import { Router, type IRouter } from "express";
-import { generateTextStream } from "@workspace/integrations-ibm-watsonx";
+import { generateTextStream } from "../lib/watsonx";
 
 const router: IRouter = Router();
 
